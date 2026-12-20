@@ -50,3 +50,4 @@
 /secrets/
 *.sqlite3*
 /AGENTS.md
+!.env.example

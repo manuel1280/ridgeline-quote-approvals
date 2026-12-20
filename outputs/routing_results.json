@@ -1,0 +1,126 @@
+[
+  {
+    "specialist_review_flags": [],
+    "net_total": 435.23,
+    "effective_discount_pct": 8.0,
+    "status": "specialist_only",
+    "approver_id": null,
+    "draft_id": "DQ-24101",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [],
+    "net_total": 132.46,
+    "effective_discount_pct": 18.0,
+    "status": "approver_required",
+    "approver_id": "U01",
+    "draft_id": "DQ-24102",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 3,
+        "reason": "Part not found in stock API"
+      }
+    ],
+    "net_total": 728.8,
+    "effective_discount_pct": 26.22,
+    "status": "approver_required",
+    "approver_id": "U05",
+    "draft_id": "DQ-24103",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 1,
+        "reason": "Stock stale or undated"
+      }
+    ],
+    "net_total": 2191.0,
+    "effective_discount_pct": 30.0,
+    "status": "approver_required",
+    "approver_id": "U05",
+    "draft_id": "DQ-24104",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 3,
+        "reason": "Extraction confidence 0.62"
+      }
+    ],
+    "net_total": 471.2,
+    "effective_discount_pct": 5.0,
+    "status": "specialist_only",
+    "approver_id": null,
+    "draft_id": "DQ-24105",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [],
+    "net_total": 47652.0,
+    "effective_discount_pct": 5.0,
+    "status": "approver_required",
+    "approver_id": "U04",
+    "draft_id": "DQ-24106",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 1,
+        "reason": "Expired contract, using list price"
+      }
+    ],
+    "net_total": 456.54,
+    "effective_discount_pct": 15.38,
+    "status": "approver_required",
+    "approver_id": "U01",
+    "draft_id": "DQ-24107",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 1,
+        "reason": "Out of stock"
+      }
+    ],
+    "net_total": 1517.4,
+    "effective_discount_pct": 10.0,
+    "status": "specialist_only",
+    "approver_id": null,
+    "draft_id": "DQ-24108",
+    "duplicate_of": null
+  },
+  {
+    "specialist_review_flags": [
+      {
+        "line": 3,
+        "reason": "Extraction confidence 0.79"
+      },
+      {
+        "line": 6,
+        "reason": "Stock stale or undated"
+      }
+    ],
+    "net_total": 1409.86,
+    "effective_discount_pct": 18.36,
+    "status": "approver_required",
+    "approver_id": "U04",
+    "draft_id": "DQ-24109",
+    "duplicate_of": null
+  },
+  {
+    "draft_id": "DQ-24110",
+    "status": "duplicate",
+    "duplicate_of": "DQ-24102",
+    "net_total": null,
+    "effective_discount_pct": null,
+    "approver_id": null,
+    "specialist_review_flags": []
+  }
+]

@@ -1,0 +1,9 @@
+specialist_discount_max: 15
+manager_discount_max: 25
+manager_net_min: 25000
+confidence_min: 0.85
+stock_hours: 24
+reporting_hours: 36
+duplicate_hours: 24
+stock_attempts: 3
+timeout_seconds: 2
