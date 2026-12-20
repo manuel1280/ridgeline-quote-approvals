@@ -32,8 +32,9 @@ bin/rails test
 
 ## Approach
 
-- **Key decision.** Route on the effective discount. Contract pricing can push a quote over an approval limit even when the proposed discount is below it.
+- **Key decision.** Route on the effective discount. For DQ-24107, contract pricing raises the effective discount from the proposed 12% to 15.38%, triggering regional approval.
 - `QuoteReviewer` reads the nightly CSV export. It uses the customer’s contract price from the start date through the end date. Otherwise it uses list price and flags any expired contract.
+- For each line, `QuoteReviewer` calls `GET /v1/stock/{part_number}` on the mock stock API. It flags a missing part or a part with no positive quantity in any warehouse.
 - The proposed discount applies to the sum of unit prices times quantities. Effective discount is `100 × (1 − net total / total at list price)`. Routing happens before rounding.
 - `QuoteRouter` reads the customer’s region and approver directory. [The rules file](config/quote_rules.yml) sets the thresholds. Above 25% goes to the VP. Otherwise, above 15% or at least $25,000 net goes to the regional manager. The rest need only a specialist.
 - An absent approver’s backup takes over. A missing approver or circular backup chain blocks approval and flags the quote.
